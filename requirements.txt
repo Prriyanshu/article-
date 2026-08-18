@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+numpy
+pymupdf
+matplotlib
+networkx
+scipy
+pillow
+tqdm
+python-dotenv
